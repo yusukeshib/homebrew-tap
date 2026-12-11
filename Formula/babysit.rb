@@ -1,28 +1,28 @@
 class Babysit < Formula
   desc "Wrap shell commands in a PTY for external AI agents"
   homepage "https://github.com/yusukeshib/babysit"
-  version "0.20.2"
+  version "0.21.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/yusukeshib/babysit/releases/download/v#{version}/babysit-aarch64-darwin"
-      sha256 "a5d169b76ceb3525a9ba983b0afe4fd1079f6cc2dda223a3f58fc34ed3284cf1"
+      sha256 "7b2f4d58648c74ffac05b3af4629764372c3762dc0f5d95a18adadb78ec22376"
     end
     on_intel do
       url "https://github.com/yusukeshib/babysit/releases/download/v#{version}/babysit-x86_64-darwin"
-      sha256 "ef1056bad01e835d127c9c5d3428fed8f71041fc09144053da6ae354f88f29ae"
+      sha256 "d7f503bda951287d0be706826faba311f956a8d3b684841a63a21c0e94b57486"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/yusukeshib/babysit/releases/download/v#{version}/babysit-aarch64-linux"
-      sha256 "9ff61c8d7dda3014b12851a1a2a70b29574969bb424bbf4f300926d23526ed46"
+      sha256 "a777fe5c63003595260fd62ecea0d098d876df99a0f3a9e192276bdfe6a9a090"
     end
     on_intel do
       url "https://github.com/yusukeshib/babysit/releases/download/v#{version}/babysit-x86_64-linux"
-      sha256 "ecaba03014a5ef1a70122909c271e0e6b50857413b0f83c32ca59212dd974783"
+      sha256 "4b5577158a4c4c54455240f91fd7c269dd5d4f0bce6880fafa8c64decb8f0550"
     end
   end
 
