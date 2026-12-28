@@ -1,30 +1,30 @@
 class Tebure < Formula
   desc "Video stabilization without a camera profile, for AI agents"
   homepage "https://github.com/yusukeshib/tebure"
-  version "0.1.0"
+  version "0.1.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "ffmpeg"
 
   on_macos do
     on_arm do
-      url "https://github.com/yusukeshib/tebure/releases/download/v0.1.0/tebure-aarch64-darwin"
-      sha256 "46f2f3f31a73337217a6e0d0bbbc97b957645d17d7bb145b034a8acf7d25f2de"
+      url "https://github.com/yusukeshib/tebure/releases/download/v0.1.1/tebure-aarch64-darwin"
+      sha256 "92cfe44ad3362f089082eaee96109f909d51032dee654dc9681ae29254686e8f"
     end
     on_intel do
-      url "https://github.com/yusukeshib/tebure/releases/download/v0.1.0/tebure-x86_64-darwin"
-      sha256 "e42435248cdbbc33c966e75a11babc03c2dee33b69358529f8f95d2b5caf60ba"
+      url "https://github.com/yusukeshib/tebure/releases/download/v0.1.1/tebure-x86_64-darwin"
+      sha256 "6fa09bd4205cbeafadc72850e9707791cbd68eeab94189ec1db6e2095df97db7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yusukeshib/tebure/releases/download/v0.1.0/tebure-aarch64-linux"
-      sha256 "beeef6f22cdb86ea25c4aafa02726ffb1d1f495fe540ac7ebec309a6d129eeb2"
+      url "https://github.com/yusukeshib/tebure/releases/download/v0.1.1/tebure-aarch64-linux"
+      sha256 "b56c98e2c36bc2d8e38e390ed6d243b349ac3fdec32df5e25678ec59664d3995"
     end
     on_intel do
-      url "https://github.com/yusukeshib/tebure/releases/download/v0.1.0/tebure-x86_64-linux"
-      sha256 "baf365577075f1be697d92d1d8864231cdeb84996c3adf7f3156f86c5e8e37ee"
+      url "https://github.com/yusukeshib/tebure/releases/download/v0.1.1/tebure-x86_64-linux"
+      sha256 "454d05267104d65414791bbac94af1792d18726ff69a2a461b12ecb031e4bc54"
     end
   end
 
